@@ -201,3 +201,5 @@ metadata:
   resourceVersion: "234"
   uid: 8d6cd618-8156-4d10-8ac6-9c76275475ef
 ~~~
+
+after Done renewing certificates. You must restart the kube-apiserver, kube-controller-manager, kube-scheduler and etcd, so that they can use the new certificates.

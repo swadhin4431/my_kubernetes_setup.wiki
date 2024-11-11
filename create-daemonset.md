@@ -7,39 +7,39 @@ vim 11.yaml
 2. Then we adjust the yaml to:
 ~~~
 apiVersion: apps/v1
-kind: DaemonSet                                     **# change from Deployment to Daemonset**
+kind: DaemonSet                                     # change from Deployment to Daemonset
 metadata:
   creationTimestamp: null
-  labels:                                           **# add**
-    id: ds-important                                **# add**
-    uuid: 18426a0b-5f59-4e10-923f-c0e078e82462      **# add**
+  labels:                                           # add
+    id: ds-important                                # add
+    uuid: 18426a0b-5f59-4e10-923f-c0e078e82462      # add
   name: ds-important
-  namespace: project-tiger                          **# important**
+  namespace: project-tiger                          # important
 spec:
-  #replicas: 1                                      **# remove**
+  #replicas: 1                                      # remove
   selector:
     matchLabels:
-      id: ds-important                              **# add**
-      uuid: 18426a0b-5f59-4e10-923f-c0e078e82462    **# add**
-  #strategy: {}                                     **# remove**
+      id: ds-important                              # add
+      uuid: 18426a0b-5f59-4e10-923f-c0e078e82462    # add
+  #strategy: {}                                     # remove
   template:
     metadata:
       creationTimestamp: null
       labels:
-        id: ds-important                            **# add**
-        uuid: 18426a0b-5f59-4e10-923f-c0e078e82462  **# add**
+        id: ds-important                            # add
+        uuid: 18426a0b-5f59-4e10-923f-c0e078e82462  # add
     spec:
       containers:
       - image: httpd:2.4-alpine
         name: ds-important
         resources:
-          requests:                                 **# add**
-            cpu: 10m                                **# add**
-            memory: 10Mi                            **# add**
-      tolerations:                                  **# add**
-      - effect: NoSchedule                          **# add**
-        key: node-role.kubernetes.io/control-plane  **# add**
-#status: {}                                         **# remove**
+          requests:                                 # add
+            cpu: 10m                                # add
+            memory: 10Mi                            # add
+      tolerations:                                  # add
+      - effect: NoSchedule                          # add
+        key: node-role.kubernetes.io/control-plane  # add
+#status: {}                                         # remove
 ~~~
 
 3. It was requested that the DaemonSet runs on all nodes, so we need to specify the toleration for this.

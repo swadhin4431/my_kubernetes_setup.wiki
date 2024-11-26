@@ -1,3 +1,4 @@
+~~~~
  1213  [2024-11-26 21:54:25] git add -A
  1214  [2024-11-26 21:54:32] git status
  1215  [2024-11-26 21:54:44] git commit -m "initial commit"
@@ -14,3 +15,4 @@
  1226  [2024-11-26 21:57:16] git pull origin main
  1227  [2024-11-26 21:57:25] git push -u origin main --force
  1228  [2024-11-26 21:58:08] git status
+~~~~

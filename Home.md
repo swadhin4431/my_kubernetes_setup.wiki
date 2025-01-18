@@ -10,3 +10,7 @@ Welcome to the my_kubenertes_setup wiki!
 * [Etcd certificate check](https://github.com/swadhin4431/my_kubernetes_setup/wiki/etcd-certificate-check)
 * [Docker network namespace access](https://github.com/swadhin4431/my_kubernetes_setup/wiki/docker-network-namespace-access)
 * [Etcd backup restoration ops](https://github.com/swadhin4431/my_kubernetes_setup/wiki/Etcd%E2%80%90bakup%E2%80%90restoration%E2%80%90ops)
+
+
+# 3. CKA Expected questions
+[node selector scheduling questions](https://github.com/swadhin4431/my_kubernetes_setup/wiki/node-selector)

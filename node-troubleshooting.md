@@ -5,6 +5,8 @@ Investigate why this is the case, and perform any appropriate steps to bring the
 
 solution:
 
+describe the node
+if the node status is unknownnodestatus, then
 check kubelet status 
 tried to restart 
 if it is still showing activating , then something is wrong in the node configuration
